@@ -1,5 +1,4 @@
-<h2>Historial de Meetings</h2>
+## Historial de Meetings
 
-<h3>
- Sprint1
-</h3>
+
+### Sprint1
