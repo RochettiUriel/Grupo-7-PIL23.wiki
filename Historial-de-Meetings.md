@@ -1,5 +1,4 @@
 ## Historial de Meetings
 
 
-### Sprint1
-[Link](./Meetings-Sprint1)
+### [Sprint 1](./Meetings-Sprint1)
