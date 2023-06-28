@@ -1,7 +1,7 @@
-### Planning:
+### [Planning](/Planning-Sprint1)
 
-### Dailys:
+### Dailys
 
-### Review:
+### Review
 
-### Retrospective:
+### Retrospective
