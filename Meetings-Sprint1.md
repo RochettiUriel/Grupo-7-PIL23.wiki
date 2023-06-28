@@ -1,4 +1,4 @@
-### [Planning](/Planning-Sprint1)
+### [Planning](./Planning-Sprint1)
 
 ### Dailys
 
