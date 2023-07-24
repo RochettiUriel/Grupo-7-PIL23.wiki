@@ -1,0 +1,1 @@
+[https://docs.google.com/presentation/d/1p_75xisZ0LbzclYP582J7YuGVUaLc9KM0VbWCjRZFxg/edit?usp=sharing](Presentación Sprint 1)
